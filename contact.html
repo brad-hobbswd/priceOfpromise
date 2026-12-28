@@ -11,7 +11,12 @@
 .contact-panel p{margin-bottom:20px}
 .contact-email{display:inline-block;margin:10px 0 22px;padding:14px 24px;border-radius:999px;background:linear-gradient(135deg,#d4b06a,#f0cf8c);color:#0d1d3a!important;font-weight:bold;overflow-wrap:anywhere}
 .contact-note{color:var(--muted);font-size:.95rem}
-@media(max-width:600px){.contact-panel{padding:25px 19px}.contact-email{max-width:100%;font-size:.95rem}}
+.book-footer{margin-top:65px;padding:35px 0 10px}
+.footer-navigation{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:12px 24px;margin:0 auto 25px}
+.footer-navigation a{color:var(--gold-light);font-size:.98rem;font-weight:bold;text-decoration:none}
+.footer-navigation a:hover{color:#fff;text-decoration:underline}
+.footer-credit{margin:0;color:var(--muted);font-size:.9rem}
+@media(max-width:600px){.contact-panel{padding:25px 19px}.contact-email{max-width:100%;font-size:.95rem}.footer-navigation{gap:12px 18px}}
 </style>
 </head>
 <body>
@@ -27,7 +32,19 @@
 <p style="text-align:center"><a class="contact-email" href="mailto:authors.page@icloud.com?subject=The%20Price%20of%20a%20Promise%20%7C%20Reader%20Correspondence">authors.page@icloud.com</a></p>
 <p class="contact-note">Please include “The Price of a Promise” in the subject line so your message can be identified.</p>
 </div>
-<div class="book-footer"><p>© Bradley Hobbs</p></div>
+<footer class="book-footer">
+<nav class="footer-navigation" aria-label="Book navigation">
+<a href="index.html">Home</a>
+<a href="contents.html">Contents</a>
+<a href="prologue.html">Prologue</a>
+<a href="introduction.html">Introduction</a>
+<a href="chapter1.html">Begin Reading</a>
+<a href="conclusion.html">Conclusion</a>
+<a href="about.html">About the Author</a>
+<a href="contact.html" aria-current="page">Contact</a>
+</nav>
+<p class="footer-credit">© Bradley Hobbs · <em>The Price of a Promise</em></p>
+</footer>
 </section>
 </main>
 </body>
