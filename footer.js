@@ -1,0 +1,1 @@
+(function(){const mount=document.getElementById("shared-book-footer");if(!mount)return;fetch("footer.html",{cache:"no-store"}).then(function(response){if(!response.ok)throw new Error("Shared footer could not be loaded");return response.text()}).then(function(markup){mount.innerHTML=markup}).catch(function(error){console.error(error)})})();
